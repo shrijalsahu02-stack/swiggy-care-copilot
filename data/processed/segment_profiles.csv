@@ -1,0 +1,5 @@
+segment,customer_count,order_count,total_spend,avg_order_value,avg_delivery_min,refund_rate,high_value_order_rate
+0,66,1.74,742.94,435.78,67.62,0.74,0.09
+1,400,6.48,1944.54,297.65,50.26,0.1,0.0
+2,365,1.79,638.48,362.91,48.92,0.02,0.0
+3,217,2.94,2418.82,859.56,50.99,0.1,0.68

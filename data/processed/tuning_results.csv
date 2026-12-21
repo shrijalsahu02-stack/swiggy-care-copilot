@@ -1,0 +1,4 @@
+model,best_cv_pr_auc,best_parameters
+Logistic Regression,0.41235099634299527,"{'classifier__C': 0.01, 'classifier__class_weight': None}"
+Random Forest,0.3930741810508167,"{'class_weight': 'balanced_subsample', 'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 250}"
+XGBoost,0.38713891691779523,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 150, 'scale_pos_weight': 1}"
