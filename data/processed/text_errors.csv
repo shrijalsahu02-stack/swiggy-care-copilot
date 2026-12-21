@@ -1,0 +1,4 @@
+ticket_id,order_id,ticket_text,category,cleaned_text,predicted_category,confidence,correct_prediction
+T0096,ORD001085,"why is my dinner so delayed, the eta keeps increasing, also kyc verification is stuck and I cannot continue",late_delivery,why is my dinner so delayed the eta keeps increasing also kyc verification is stuck and i cannot continue,app_or_account,0.8458059,False
+T0770,ORD000792,"I want to change my registered mobile number, also the delivery partner is taking forever and the tracker is stuck",app_or_account,i want to change my registered mobile number also the delivery partner is taking forever and the tracker is stuck,late_delivery,0.818117,False
+T0062,ORD003835,"food still has not reached me after waiting so long, also unable to update my delivery address in the application",late_delivery,food still has not reached me after waiting so long also unable to update my delivery address in the application,app_or_account,0.5906067,False

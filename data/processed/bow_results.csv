@@ -1,0 +1,2 @@
+model,accuracy,macro_precision,macro_recall,macro_f1
+Bag-of-Words + Logistic Regression,0.9836065573770492,0.982514943299257,0.9829728187571325,0.9826269228230012
