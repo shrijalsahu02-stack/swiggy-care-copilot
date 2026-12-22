@@ -101,7 +101,7 @@ Start the API from the project root:
 uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
-Interactive documentation: http://127.0.0.1:8000/docs
+Interactive API documentation: available locally at /docs after starting the FastAPI server.
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -158,7 +158,7 @@ swiggy-care-copilot/
 Recommended Python versions for the pinned dependencies: Python 3.10 or 3.11.
 
 ```bash
-git clone https://github.com/shrijalsahu02-stack/swiggy-care-copilot.git
+git clone REPOSITORY_URL
 cd swiggy-care-copilot
 pip install -r requirements.txt
 ```
@@ -185,4 +185,4 @@ pip install -r requirements.txt
 
 Parts A-F implemented as an educational end-to-end portfolio prototype.
 
-**GitHub Repository:** https://github.com/shrijalsahu02-stack/swiggy-care-copilot
+**GitHub Repository:** This repository, main branch.
