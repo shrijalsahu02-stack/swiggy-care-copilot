@@ -128,3 +128,39 @@ the keyword baseline.
 
 A structured prompt, deterministic response component,
 and out-of-scope query filter were also implemented.
+
+
+## Hybrid Policy Retrieval Evaluation
+
+A hybrid retrieval approach was implemented to improve policy ranking.
+
+The approach combines:
+- Semantic similarity: 70%
+- Keyword overlap: 30%
+
+The system also keeps the highest-ranked chunk for each unique policy
+to avoid returning multiple chunks from the same policy in the top results.
+
+### Evaluation Results
+
+| Metric | Result |
+|---|---:|
+| Test queries | 6 |
+| Correct top-1 retrievals | 6 |
+| Incorrect top-1 retrievals | 0 |
+| Top-1 accuracy | 100% |
+
+All six test queries retrieved their expected policy as the first result.
+
+### Observation
+
+Hybrid retrieval corrected the wrong-item query, which previously
+ranked P04 above P03. The improved ranking correctly identifies
+P03 - Missing or Wrong Items.
+
+### Limitation
+
+The evaluation contains six predefined test queries. The 100% result
+should not be interpreted as guaranteed performance on all possible
+customer questions. A larger and more diverse test set is required
+for stronger evaluation.
